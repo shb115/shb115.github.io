@@ -89,6 +89,7 @@ I am a Ph.D. Candidate in the **Cryptographic Algorithm Lab** at **Korea Univers
 #### 2026
 
 <ol>
+<li value="10">"Exploiting Multiple Residue Relations in CICO Attacks on Polocolo," <strong>Hanbeom Shin</strong>, Sunyeop Kim, <em>Cryptology ePrint Archive</em>, 2026. <a href="https://eprint.iacr.org/2026/3204">[ePrint]</a></li>
 <li value="9">"Shifting Dark Matter: Two-Query Key Recovery on a Post-Quantum OPRF," <strong>Hanbeom Shin</strong>, Insung Kim, Seokhie Hong, Dongjae Lee, <em>Cryptology ePrint Archive</em>, 2026. <a href="https://eprint.iacr.org/2026/2928">[ePrint]</a></li>
 <li value="8">"SAT and Neural Network Filters for Misinjections in Fault Attacks," <strong>Hanbeom Shin</strong>, Dongwoo Kang, Donggeun Kwon, Seokhie Hong, HeeSeok Kim, <em>Cryptology ePrint Archive</em>, 2026. <a href="https://eprint.iacr.org/2026/2537">[ePrint]</a></li>
 <li value="7">"IISFA: Ineffective Instruction-Skip Fault Attacks on Bitslice Implementations," <strong>Hanbeom Shin</strong>, Dongwoo Kang, Donggeun Kwon, Seokhie Hong, HeeSeok Kim, <em>Cryptology ePrint Archive</em>, 2026. <a href="https://eprint.iacr.org/2026/2536">[ePrint]</a></li>
