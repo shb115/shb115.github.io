@@ -101,6 +101,7 @@ I am a Ph.D. Candidate in the **Cryptographic Algorithm Lab** at **Korea Univers
 </ol>
 
 # 💬 Talks
+- <strong>Key-Independent Secret-Key Distinguisher for 7-Round AES based on the Joint Generalized Zero-Difference Property</strong> <a href="/assets/slides/ASIACRYPT26-KeyIndependentAES-Slides.pdf">[Slides]</a><br /> <em class="venue-asiacrypt">ASIACRYPT 2026</em> - Hong Kong, China - 09/12/2026
 - <strong>New Exchanged Boomerang Distinguishers for 5-Round AES</strong> <a href="/assets/slides/CANS26-ExchangedBoomerang-Slides.pdf">[Slides]</a><br /> <em>CANS 2026</em> - Wollongong, Australia - 24/11/2026
 - <strong>MIFA: An MILP-based Framework for Improving Differential Fault Attacks</strong> <a href="/assets/slides/CHES26-MIFA-Slides.pdf">[Slides]</a><br /> <em class="venue">CHES 2026</em> - Antalya, Türkiye - 13/10/2026
 
